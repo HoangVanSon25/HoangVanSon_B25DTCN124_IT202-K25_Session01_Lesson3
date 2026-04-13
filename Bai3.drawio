@@ -1,0 +1,78 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36">
+  <diagram name="Trang-1" id="Abr15eXFgSMF3wG6GRnw">
+    <mxGraphModel dx="896" dy="488" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ibreod9qWattMPF9lyHg-218" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="STUDENTS" vertex="1">
+          <mxGeometry height="60" width="120" x="152" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-219" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;nbsp;LOAN_CARDS" vertex="1">
+          <mxGeometry height="60" width="120" x="532" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-220" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="LẬP" vertex="1">
+          <mxGeometry height="60" width="120" x="352" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-221" edge="1" parent="1" source="ibreod9qWattMPF9lyHg-220" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="ibreod9qWattMPF9lyHg-219" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="466" y="470" as="sourcePoint" />
+            <mxPoint x="532" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-222" connectable="0" parent="ibreod9qWattMPF9lyHg-221" style="resizable=0;html=1;whiteSpace=wrap;align=right;verticalAlign=bottom;" value="N" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-223" edge="1" parent="1" source="ibreod9qWattMPF9lyHg-220" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="ibreod9qWattMPF9lyHg-218" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="372" y="600" as="sourcePoint" />
+            <mxPoint x="532" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-224" connectable="0" parent="ibreod9qWattMPF9lyHg-223" style="resizable=0;html=1;whiteSpace=wrap;align=right;verticalAlign=bottom;" value="1" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-225" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="BOOKS" vertex="1">
+          <mxGeometry height="60" width="120" x="532" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-226" parent="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" value="CHI TIẾT" vertex="1">
+          <mxGeometry height="60" width="120" x="532" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-227" edge="1" parent="1" source="ibreod9qWattMPF9lyHg-226" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="ibreod9qWattMPF9lyHg-219" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="492" y="470" as="sourcePoint" />
+            <mxPoint x="552" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-228" connectable="0" parent="ibreod9qWattMPF9lyHg-227" style="resizable=0;html=1;whiteSpace=wrap;align=right;verticalAlign=bottom;" value="N" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-229" edge="1" parent="1" source="ibreod9qWattMPF9lyHg-226" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="ibreod9qWattMPF9lyHg-225" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="592" y="620" as="sourcePoint" />
+            <mxPoint x="652" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-230" connectable="0" parent="ibreod9qWattMPF9lyHg-229" style="resizable=0;html=1;whiteSpace=wrap;align=right;verticalAlign=bottom;" value="N" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-231" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="STATUS" vertex="1">
+          <mxGeometry height="80" width="120" x="352" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="ibreod9qWattMPF9lyHg-232" edge="1" parent="1" source="ibreod9qWattMPF9lyHg-231" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ibreod9qWattMPF9lyHg-226" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="432" y="540" as="sourcePoint" />
+            <mxPoint x="482" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
